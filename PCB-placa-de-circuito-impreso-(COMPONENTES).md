@@ -10,7 +10,7 @@ WS2812b - 10 unidades
 ## DRIVER MOTORES
 ULN2803AG - 1 unidad
 ## PULSADORES
-10 unidades
+10 unidades smd 6*6*4.3
 ## BUZZER PASIVO
 1 unidad 
 ## CONECTORES
