@@ -1,0 +1,27 @@
+# LISTADO DE COMPONENTES
+## RESISTENCIAS 0805
+10K - 3 unidades
+
+1k - 11 unidades
+## CONDENSADORES 0805
+100nf (0.1uf) - 10 unidades
+## LEDS
+WS2812b - 10 unidades
+## DRIVER MOTORES
+ULN2803AG - 1 unidad
+## PULSADORES
+10 unidades
+## BUZZER PASIVO
+1 unidad 
+## CONECTORES
+### tiras de pines 2.54mm macho
+2 de 15 pines
+
+1 de 4 pines(opcional)
+
+1 de 8 pines (incluído en la pantalla)
+
+### conectores de motores
+2 unidades
+## PANTALLA
+1.44' SPI 128*128 v1.1
