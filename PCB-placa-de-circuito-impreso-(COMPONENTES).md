@@ -22,6 +22,6 @@ ULN2803AG - 1 unidad
 1 de 8 pines (incluído en la pantalla)
 
 ### conectores de motores
-2 unidades
+2 unidades XH2.54 6 pines macho
 ## PANTALLA
 1.44' SPI 128*128 v1.1
