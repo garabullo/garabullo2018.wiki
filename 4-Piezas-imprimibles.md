@@ -1,4 +1,3 @@
-# Todas las piezas que se necesitan para la construcción de garabullo v2
-
+# Todas las piezas que se necesitan para la construcción de garabullo 
 ## CHASIS
-
+loren ipsun nomine pater...
