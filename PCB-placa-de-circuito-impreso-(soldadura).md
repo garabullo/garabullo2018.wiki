@@ -6,7 +6,7 @@ Para quien nunca haya hecho una soldadura smd (componentes de superficie), está
 Aquí una imagen de la placa antes de empezar. ¡Que nervios! :nerd_face: 
 ![placa virgen](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20placa/placa_virgen.jpg)
 
-## _**Paso 1**_
+## _**Paso 1: Ya no hay vuelta atrás**_
 Componentes: tres...y digo **tres** :three:  :pig:  resistencias de **10k 0805**.
 
 En el lateral de la pcb, están agrupadas, marcadas como 10k.
