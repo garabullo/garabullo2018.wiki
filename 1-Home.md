@@ -6,7 +6,9 @@ Esta versión de garabullo está basada en su predecesor garabullo 1º príncipe
 
 [Escornabot](https://escornabot.com) es un proyecto libre de robótica nacido en el seno de bricolabs... ¿no conoces bricolabs? :fearful: 
 
-[https://bricolabs.cc/](Bricolabs) es una pedazo de organización de makers de A Coruña... ¿no conoces A coruña? :unamused:
+[https://bricolabs.cc/](Bricolabs) es una pedazo de organización de makers de A Coruña... ¿no conoces A coruña? :fearful: 
+
+A Coruña es una ciudad al noroeste de Galicia... ¿no conoces Galicia? :unamused:
 
  ...ah vale estabas de broma... :smiley: 
 
