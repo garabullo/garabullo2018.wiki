@@ -16,3 +16,5 @@ Gracias a Tucho, Xoan Sampaíño y Rafa couto por haber hecho posible el proyect
 Gracias también a Juan González "Obijuan" por todo lo que ha hecho por la comunidad, sin él ningun proyecto de este tipo sería posible... mil gracias maestro.
 Para conocerle, si aún no le conoces:
 [Obijuan](https://es.wikipedia.org/wiki/Juan_Gonz%C3%A1lez_G%C3%B3mez) y [Obijuan academy](http://www.iearobotics.com/wiki/index.php?title=Obijuan_Academy)
+
+Gracias también a todos los que con su esfuerzo hacen que el patrimonio tecnológico de la humanidad sea una realidad.
