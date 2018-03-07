@@ -1,4 +1,4 @@
-Si has llegado hasta aquí deberías replanteartelo, pero bueno si siques queriendo montar un robot garabullo... :satisfied: yo encantado. Espero poder ayudarte con estas guías.
+Si has llegado hasta aquí deberías replanteartelo, pero bueno, si siques queriendo montar un robot garabullo... :satisfied: yo encantado. Espero poder ayudarte con estas guías.
 Esto es lo que deberías tener al terminar.
 
 El robot garabullo es un proyecto libre que nace para disfrutar aprendiendo robótica, arduino, impresión 3d, etc.
