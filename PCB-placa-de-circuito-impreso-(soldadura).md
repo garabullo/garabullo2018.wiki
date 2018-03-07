@@ -19,7 +19,7 @@ Y aquí las tres resistencias de 10k en su posición final... no eran tan compli
 
 ![10k_5](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20placa/10k_5.jpg)
 
-## _**Paso 2**_
+## _**Paso 2: terminando con las resistencias**_
 Componentes: once...y digo **once** :pig:  resistencias de **1k 0805**.
 
 Míralas ellas que bien se portan y que bien ordenaditas.
