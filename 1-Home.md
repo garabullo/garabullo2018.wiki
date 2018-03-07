@@ -1,6 +1,6 @@
 Si has llegado hasta aquí deberías replanteartelo, pero bueno, si siques queriendo montar un robot garabullo... :satisfied: yo encantado. Espero poder ayudarte con estas guías.
 Esto es lo que deberías tener al terminar.
-
+![garabullo](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20placa/garabullo.png)
 El robot garabullo es un proyecto libre que nace para disfrutar aprendiendo robótica, arduino, impresión 3d, etc.
 Esta versión de garabullo está basada en su predecesor garabullo 1º príncipe de los electrones, que a su vez está basado en escornabot... ¿no conoces escornabot? :fearful: no me lo puedo creer.
 
