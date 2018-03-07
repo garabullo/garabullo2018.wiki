@@ -13,7 +13,7 @@ A Coruña es una ciudad al noroeste de Galicia... ¿no conoces Galicia? :unamuse
  ...ah vale estabas de broma... :smiley: 
 
 Ahora en serio. Si nunca has construído un robot puede que la opción de escornabot sea más asequible como primera opción.
-Gracias a Tucho, Xoan Sampaíño y Rafa couto por haber hecho posible el proyecto escornabot. Si necesitas más información sobre ese proyecto en la web de [Escornabot](https://escornabot.com) tienes todo lo necesario.
+Gracias a Tucho, Xoan Sampaíño y Rafa Couto por haber hecho posible el proyecto escornabot. Si necesitas más información sobre ese proyecto en la web de [Escornabot](https://escornabot.com) tienes todo lo necesario.
 
 Gracias también a Juan González "Obijuan" por todo lo que ha hecho por la comunidad, sin él ningun proyecto de este tipo sería posible... mil gracias maestro.
 Para conocerle, si aún no le conoces:
