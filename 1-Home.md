@@ -3,5 +3,16 @@ Esto es lo que deberías tener al terminar.
 
 El robot garabullo es un proyecto libre que nace para disfrutar aprendiendo robótica, arduino, impresión 3d, etc.
 Esta versión de garabullo está basada en su predecesor garabullo 1º príncipe de los electrones, que a su vez está basado en escornabot... ¿no conoces escornabot? :fearful: no me lo puedo creer.
+
 [Escornabot](https://escornabot.com) es un proyecto libre de robótica nacido en el seno de bricolabs... ¿no conoces bricolabs? :fearful: 
-[https://bricolabs.cc/](Bricolabs) es una pedazo de organización de makers de A Coruña... ¿no conoces A coruña? :unamused: ...ah vale estabas de broma... :smiley: 
+
+[https://bricolabs.cc/](Bricolabs) es una pedazo de organización de makers de A Coruña... ¿no conoces A coruña? :unamused:
+
+ ...ah vale estabas de broma... :smiley: 
+
+Ahora en serio. Si nunca has construído un robot puede que la opción de escornabot sea más asequible como primera opción.
+Gracias a Tucho, Xoan Sampaíño y Rafa couto por haber hecho posible el proyecto escornabot. Si necesitas más información sobre ese proyecto en la web de [Escornabot](https://escornabot.com) tienes todo lo necesario.
+
+Gracias también a Juan González "Obijuan" por todo lo que ha hecho por la comunidad, sin él ningun proyecto de este tipo sería posible... mil gracias maestro.
+Para conocerle, si aún no le conoces:
+[Obijuan](https://es.wikipedia.org/wiki/Juan_Gonz%C3%A1lez_G%C3%B3mez) y [Obijuan academy](http://www.iearobotics.com/wiki/index.php?title=Obijuan_Academy)
