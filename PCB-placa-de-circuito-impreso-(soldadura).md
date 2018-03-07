@@ -4,7 +4,7 @@
 Para quien nunca haya hecho una soldadura smd (componentes de superficie), está muy bien explicado por el gran Alex Taracido en este [VIDEO](https://youtu.be/99uU-gc-bck)
 
 ## _**Paso 1**_
-Componentes: tres...y digo **tres** resistencias de **10k 0805**.
+Componentes: tres...y digo **tres** :three:  :pig:  resistencias de **10k 0805**.
 
 En el lateral de la pcb, están agrupadas, marcadas como 10k.
 ![10k](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20placa/10k.jpg)
