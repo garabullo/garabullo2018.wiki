@@ -24,4 +24,6 @@ ULN2803AG - 1 unidad
 ### conectores de motores
 2 unidades XH2.54 **5** pines macho
 ## PANTALLA
+![](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20placa/pantalla1.jpg)
+
 1.44' SPI 128*128 v1.1
