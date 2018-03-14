@@ -10,7 +10,8 @@ El objetivo del sistema de alimentación es, principalmente, que el robot sea f�
 Las baterías de litio están en muchos dispositivos, y a día de hoy son bastante seguras si se utilizan con ciertas precauciones. Prácticamente todo el robot funciona a 5v por lo que había dos opciones; la primera, colocar una batería de litio con un step-up que suba el voltaje a esos 5v. La segunda, colocar dos baterías en serie y utilizar, o bien el regulador del arduíno, o uno externo para bajar a 5v. Lo más simple me pareció usar una batería con step-up.
 
 Para la carga de la batería se aprovecha una placa específica para cargar baterías de litio que además tiene varias protecciones. Muy interesante la de corte de batería cuando baja de un umbral de voltaje seguro.
-
+![bateria1](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20wiki/baterias1.jpg)
+![baterias2](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20wiki/baterias2.jpg)
 La batería es una 18650 principalmente porque se pueden conseguir reciclando baterías de portatil en desuso, este poceso tiene riesgos y se recomienda leer un poco antes en foros sobre las precauciones de este proceso. Este proceso no debe dejársele a menores sin supervisión, avisados estamos. En caso de adquirirla nueva se recomienda comprar una específica para ser soldada con lengüetas.
 
 # _**SEGURIDAD**_
@@ -32,9 +33,12 @@ Cállate niña!... en fin, decía... el de la izquierda no tiene ninguna protecc
 Tiene cuatro pads para soldar cables. Los dos centrales son **B+** y **B-** a donde conectaremos la batería, positivo a + y negativo a -... facilito. Al lado de **B+** está la salida positivo y al lado de **B-** la salida negativo.
 
 ## Paso uno
+_**Componentes: Batería 18650,modulo de cargador, cable negro de 45mm y cable rojo de 45mm.**_
 
 Lo primero que vamos a hacer es conectar la batería y el cargador.
 
  :boy:-**niño repelente extra nº2** " _¿no es mejor dejar la batería para el final?_"
 
-A ver, niño... vete a jugar con la extra nº 1. Se puede conectar en el orden que se quiera, esto solo es una forma de hacerlo
+A ver, niño... vete a jugar con la extra nº 1. Se puede conectar en el orden que se quiera, esto solo es una forma de hacerlo. Es preferible poner primero los cables en el modulo del cargador y luego irlos conectando a la batería, de este modo nos evitamos que la batería tenga cables sueltos y minimizamos el riesgo de cortocircuitarla.
+![paso1](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20wiki/paso1.jpg)
+En la imagen vemos como los cables salen hacia abajo, y de **_B+_** sale un cable rojo al positivo de la batería, y de **_B-_** sale un cable negro al negativo de la batería.
