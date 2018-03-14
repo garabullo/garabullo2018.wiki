@@ -26,7 +26,15 @@ Hay muchos tipos de cargadores para baterías de litio. El elegido está basado 
 
 El primero que se ve, el de la izquierda...
 
--**niño repelente extra nº1** " _yo vi primero el de la derecha_"
+:girl: -**niña repelente extra nº1** " _yo vi primero el de la derecha_"
 
-Cállate niño!... en fin, decía... el de la izquierda no tiene ninguna protección por lo que, aunque como cargador sirve no es el elegido. Los dos siguientes son básicamente lo mismo, aunque los chips están dispuestos en situaciones diferentes, especialmente los leds de estado. El chasis tiene en su parte inferior una abertura para ver los leds testigo del central por lo que ese es el bueno.
+Cállate niña!... en fin, decía... el de la izquierda no tiene ninguna protección por lo que, aunque como cargador sirve no es el elegido. Los dos siguientes son básicamente lo mismo, aunque los chips están dispuestos en situaciones diferentes, especialmente los leds de estado. El chasis tiene en su parte inferior una abertura para ver los leds testigo del central por lo que ese es el bueno.
 Tiene cuatro pads para soldar cables. Los dos centrales son **B+** y **B-** a donde conectaremos la batería, positivo a + y negativo a -... facilito. Al lado de **B+** está la salida positivo y al lado de **B-** la salida negativo.
+
+## Paso uno
+
+Lo primero que vamos a hacer es conectar la batería y el cargador.
+
+ :boy:-**niño repelente extra nº2** " _¿no es mejor dejar la batería para el final?_"
+
+A ver, niño... vete a jugar con la extra nº 1. Se puede conectar en el orden que se quiera, esto solo es una forma de hacerlo
