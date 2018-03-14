@@ -29,4 +29,4 @@ El primero que se ve, el de la izquierda...
 -**niño repelente extra nº1** " _yo vi primero el de la derecha_"
 
 Cállate niño!... en fin, decía... el de la izquierda no tiene ninguna protección por lo que, aunque como cargador sirve no es el elegido. Los dos siguientes son básicamente lo mismo, aunque los chips están dispuestos en situaciones diferentes, especialmente los leds de estado. El chasis tiene en su parte inferior una abertura para ver los leds testigo del central por lo que ese es el bueno.
-Tiene cuatro pads para soldar cables. Los dos centrales son B+ y B- a donde conectaremos la batería, positivo a + y negativo a -... facilito.
+Tiene cuatro pads para soldar cables. Los dos centrales son **B+** y **B-** a donde conectaremos la batería, positivo a + y negativo a -... facilito. Al lado de **B+** está la salida positivo y al lado de **B-** la salida negativo.
