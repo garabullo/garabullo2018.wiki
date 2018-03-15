@@ -18,8 +18,16 @@ La batería es una 18650 principalmente porque se pueden conseguir reciclando ba
 Como decía el proceso de soldado del sistema de alimentación no está exento de riesgos y no debe abordarse de forma alocada. Despacito y buena letra. Esta guía pretende ser una ayuda a la hora de ir soldando los cables evitando especialmente cortocircuitos, aunque sin sentido común y calma...
 
 # _**COMENZAMOS**_
-
 ***
+## **_CABLEADO_**
+Necesitamos cables... un misterio, si :alien: 
+
+Aproximadamete necesitamos para la conexión de toda la alimentación unos 20cm de cable negro y unos quince de cable rojo, además un prolongador de servo de unos 15cm. Para los cables rojo y negro, se pueden conseguir de unos conectores "jst" o de batería como en las imágenes.
+![](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20wiki/cables.jpg)
+![cable](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20wiki/cable_servo.jpg)
+Una forma sencilla de conseguir "todo en uno" es hacerse con un prolongador de servo de 500mm, así conseguimos todo el cableado en uno.
+
+
 ## **_EL CARGADOR_**
 Hay muchos tipos de cargadores para baterías de litio. El elegido está basado en el chip **tp4056**. Al buscar este modelo suelen aparecer los tres que vemos en esta imagen. :eye: 
 
