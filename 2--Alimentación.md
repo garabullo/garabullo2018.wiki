@@ -40,7 +40,7 @@ El primero que se ve, el de la izquierda...
 Cállate niña!... en fin, decía... el de la izquierda no tiene ninguna protección por lo que, aunque como cargador sirve no es el elegido. Los dos siguientes son básicamente lo mismo, aunque los chips están dispuestos en situaciones diferentes, especialmente los leds de estado. El chasis tiene en su parte inferior una abertura para ver los leds testigo del central por lo que ese es el bueno.
 Tiene cuatro pads para soldar cables. Los dos centrales son **B+** y **B-** a donde conectaremos la batería, positivo a + y negativo a -... facilito. Al lado de **B+** está la salida positivo y al lado de **B-** la salida negativo.
 
-## Paso uno
+## Paso uno: batería y cagador.
 _**Componentes: Batería 18650,modulo de cargador, cable negro de 45mm y cable rojo de 45mm.**_
 
 Lo primero que vamos a hacer es conectar la batería y el cargador.
@@ -49,4 +49,11 @@ Lo primero que vamos a hacer es conectar la batería y el cargador.
 
 A ver, niño... vete a jugar con la extra nº 1. Se puede conectar en el orden que se quiera, esto solo es una forma de hacerlo. Es preferible poner primero los cables en el modulo del cargador y luego irlos conectando a la batería, de este modo nos evitamos que la batería tenga cables sueltos y minimizamos el riesgo de cortocircuitarla.
 ![paso1](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20wiki/paso1.jpg)
-En la imagen vemos como los cables salen hacia abajo, y de **_B+_** sale un cable rojo al positivo de la batería, y de **_B-_** sale un cable negro al negativo de la batería.
+En la imagen vemos como los cables salen hacia abajo, y de **_B+_** sale un cable rojo al positivo de la batería, y de **_B-_** sale un cable negro al negativo de la batería. Ya casi terminamos... ya... jeje Aguanta Luis!!!
+
+## Paso dos: interruptor
+_**Componentes: Cables negros de 40mm y 100mm. Interruptor "slide switch spdt" como en la imagen.
+
+[foto switch]
+
+Lo siguiente que vamos a hacer es conectar el interruptor.
