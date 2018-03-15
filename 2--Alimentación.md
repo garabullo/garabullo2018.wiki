@@ -52,7 +52,7 @@ A ver, niño... vete a jugar con la extra nº 1. Se puede conectar en el orden q
 En la imagen vemos como los cables salen hacia abajo, y de **_B+_** sale un cable rojo al positivo de la batería, y de **_B-_** sale un cable negro al negativo de la batería. Ya casi terminamos... ya... jeje Aguanta Luis!!!
 
 ## Paso dos: interruptor
-_**Componentes: Cables negros de 40mm y 100mm. Interruptor "slide switch spdt" como en la imagen.
+_**Componentes: Cables negros de 40mm y 100mm. Interruptor "slide switch spdt" como en la imagen.**_
 
 [foto switch]
 
