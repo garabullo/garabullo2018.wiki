@@ -57,4 +57,5 @@ _**Componentes: Cables negros de 40mm y 100mm. Interruptor "slide switch spdt" c
 [foto switch]
 
 Lo siguiente que vamos a hacer es conectar el interruptor. El interruptor sirve para interrumpir el paso de corriente, si sirviese para interrumpir el paso del agua se llamaría paraguas, o grifo tal vez... 
+
 Como vamos a tener dos cables saliendo del positivo de la batería, luego veremos por qué, el interruptor va a cortar el negativo, para ello simplemente, en el módulo cargador, conectaremos un cable negro de 40mm aproximadamente, entre el pin del módulo marcado como "_**OUT -**_" y la conexión central del interruptor quedando como se ve en la imagen.
