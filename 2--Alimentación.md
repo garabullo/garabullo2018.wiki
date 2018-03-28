@@ -58,6 +58,8 @@ _**Componentes: Cables negros de 40mm y 100mm. Interruptor "slide switch spdt" c
 
 Lo siguiente que vamos a hacer es conectar el interruptor. El interruptor sirve para interrumpir el paso de corriente, si sirviese para interrumpir el paso del agua se llamaría paraguas, o grifo tal vez... :man_cartwheeling: 
 
-Como vamos a tener dos cables saliendo del positivo de la batería, luego veremos por qué, el interruptor va a cortar el negativo, para ello simplemente, en el módulo cargador, conectaremos un cable negro de 40mm aproximadamente, entre el pin del módulo marcado como "_**OUT -**_" y la conexión central del interruptor quedando como se ve en la imagen. Las flechas negras unidas con la línea cyan marcan este paso (que bien dibujo :man_facepalming:)... luego donde va la flecha verde colocaremos el cable de 100mm que irá a la entrada del step_up.
+Como vamos a tener dos cables saliendo del positivo de la batería, luego veremos por qué, el interruptor va a cortar el negativo, para ello simplemente, en el módulo cargador, conectaremos un cable negro de 40mm aproximadamente, entre el pin del módulo marcado como "_**OUT -**_" y la conexión central del interruptor, quedando como se ve en la imagen. Las flechas negras unidas con la línea cyan marcan este paso (que bien dibujo :man_facepalming:). Luego, donde va la flecha verde, colocaremos el cable de 100mm, que irá a la entrada del step_up.
+
+:eyes: ojito!, de momento el cable de 100mm lo tenemos "al aire", así que si tenemos el interruptor como en la imagen no pasará corriente por él. Si lo deslizamos hacia la derecha estará conectado y podemos hacer un corto si tocamos con la punta en el positivo de la batería o en alguna parte del módulo cargador. Murphy está al acecho :roll_eyes: 
 
 ![interruptor_soldado](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20wiki/interruptor_soldado.jpg)
