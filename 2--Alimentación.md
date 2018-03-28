@@ -63,3 +63,28 @@ Como vamos a tener dos cables saliendo del positivo de la batería, luego veremo
 ![interruptor_soldado](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20wiki/interruptor_soldado.jpg)
 
 :eyes: ojito!, de momento el cable de 100mm lo tenemos "al aire", así que si tenemos el interruptor como en la imagen no pasará corriente por él. Si lo deslizamos hacia la derecha estará conectado y podemos hacer un corto si tocamos con la punta en el positivo de la batería o en alguna parte del módulo cargador. Murphy está al acecho :roll_eyes: 
+
+## Paso tres: step-up
+_**Componentes: Cable rojo de 100mm. step-up MT3608**_
+
+El cable negro que quedó al aire en el paso anterior, vamos a conectarlo al step-up, en la conexión marcada como "_**VIN-**_". El cable debe salir hacia el lado que no tiene componentes, como en la imagen.
+![ENTRADA_STEP_UP](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20wiki/entrada_step_up.jpg)
+Ahora conectaremos el cable rojo de 100mm aproximadamente, entre el pin que quedó libre del **módulo del cargador** marcado como _**"OUT+"**_ al módulo step-up marcado como _**"VIN+"**_. 
+
+## Paso cuatro: regular el step-up
+_**Herramientas: Multímetro o polímetro o voltímetro y un gnomo con una motosierra**_
+
+Lo primero será ver cual es el voltaje de salida del step-up. Para ello debemos conectar el interruptor para dar salida al módulo cargador hacia el step-up. 
+
+:warning:  :warning:  :warning:
+**Es posible que la primera vez que se conecte no funcione, a veces estos módulos no detectan la batería hasta que se carga desde el propio cargador. Por ello lo mejor es conectar el módulo a un cargador de móvil.**
+
+Suponiendo que ya tenemos una lectura entre VOUT+ y VOUT- del step_up, es posible que nos de una lectura de unos 3v y poco o 12v, dependiendo del fabricante suelen venir así. Por eso vamos a regularlo ahora, si conectásemos la placa directamente 12v el Dios del humo haría en nosotros según su voluntad. Debemos regularlo a 5v... cuarta arriba, cuarta abajo... en serio, si lo regulamos a 5.1 v no va a pasar nada, pero como decían en el precio justo... ojo, sin pasarse. Eso, entre 5v y 5.1v no hay problema.
+
+![regular_step_up](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20wiki/regular_step_up.jpg)
+
+Para regularlo necesitaremos ahora el gnomo con la motosierra, es posible que en tu ferretería más cercana no tengan, entonces no busques más, un destornillador plano de punta fina también sirve, ¿como de fina?... pues que entre en el tornillo alma de cántaro, que hay que decirlo todo. 
+![tornillo_step_up](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20wiki/step_up_regular.jpg)
+En la imagen se ve cual es el tornillo, el que tiene, no hay otro, si tenemos que aumentar el voltaje debemos "destornillar", es decir, girar en el sentido contrario a las agujas del reloj, si por el contrario el voltaje es muy alto giraremos en el sentido de las agujas del reloj. **¿no va?... ¡¡¡ten fé!!!**. Estos reguladores normalmente tardan un montón en "hacer caso". El tornillo es de un potenciómetro "multivuelta" ¿que significa?... multi... vuelta...¿de verdad hay que explicarlo?
+
+**¿YA ESTÁ?...APAGA EL INTERRUPTOR PARA SEGUIR.** Una vez regulado ya estamos listos para el último paso, poner el cable de alimentación de la placa... que nervios, pero apaga el interruptor... no te lo digo más... no hay lucecitas encendidas, pero vamos a seguir soldando.
