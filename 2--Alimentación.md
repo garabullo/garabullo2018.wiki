@@ -88,3 +88,22 @@ Para regularlo necesitaremos ahora el gnomo con la motosierra, es posible que en
 En la imagen se ve cual es el tornillo, el que tiene, no hay otro, si tenemos que aumentar el voltaje debemos "destornillar", es decir, girar en el sentido contrario a las agujas del reloj, si por el contrario el voltaje es muy alto giraremos en el sentido de las agujas del reloj. **¿no va?... ¡¡¡ten fé!!!**. Estos reguladores normalmente tardan un montón en "hacer caso". El tornillo es de un potenciómetro "multivuelta" ¿que significa?... multi... vuelta...¿de verdad hay que explicarlo?
 
 **¿YA ESTÁ?...APAGA EL INTERRUPTOR PARA SEGUIR.** Una vez regulado ya estamos listos para el último paso, poner el cable de alimentación de la placa... que nervios, pero apaga el interruptor... no te lo digo más... no hay lucecitas encendidas, pero vamos a seguir soldando.
+
+
+## Paso cinco: cables finales
+_**Material: Un cable prolongador de servo de rc.**_
+
+Lo primero será cortar dos trozos como los de la imagen. Reservaremos el corto para la placa.
+
+![cables servo](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20wiki/cables_varios.jpg)
+
+En el caso de tener servos tipo futaba los colores serán rojo para el positivo, negro para el negativo y blanco para la sonda de la batería. Por el contrario, caso de tener tipo hitec será marrón para el negativo, rojo para el positivo y amarillo anaranjado para la sonda de la batería.
+
+Simplemente conectaremos el amarillo o blanco al positivo de la batería como se ve en la imagen, junto al cable positivo que va al módulo del cargador. Es un paso peliagudo, pues es fácil desoldar el otro cable y liarse un poco con ellos, si es así siempre se pueden unir primero y volver a soldarlos... confío en ti. :wink: 
+
+![](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20wiki/sonda_bateria.jpg)
+
+Por último conectaremos el positivo y el negativo de las salidas del step-up como se ve en la imágen. Se dejan los cables que antes soldamos hacia la parte externa, en la interna, junto a la batería los que soldamos ahora, así estan más cerca del que viene de la batería y evitamos tensarlos.
+
+![salida step up](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20wiki/conexion_salida%20stepup.jpg)
+Una vez terminado ya podemos poner las piezas de bloqueo de cargador, step-up y batería. El interruptor se bloquea cuando se cierra el conjunto con la tapa.
