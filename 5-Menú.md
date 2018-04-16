@@ -2,7 +2,7 @@ loren ipsum nomine pater...
 
 De primero tenemos una richada y empanada.
 
-De segundo carne ó caldeiro.
+De segundo carne ó caldeiro. (Castro de Carballedo rules)
 
 De postre hay bica de laza.
 
