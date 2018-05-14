@@ -1,4 +1,11 @@
 # LISTADO DE COMPONENTES
+## PCB... **Claro!!!**
+Pcb... del inglés "**P**rinted **C**ircuit **B**oard.
+No confundir con "_pubol clú_ Barcelona" :man_facepalming: 
+Bueeeno...seriedad... 
+De momento la placa puede pedirse en el siguente enlace.
+[Quiero mi placa ya!!!](K)
+https://www.pcbway.com/project/shareproject/W32268AST3_garabullov2.html
 ## RESISTENCIAS 0805
 10K - 3 unidades
 
