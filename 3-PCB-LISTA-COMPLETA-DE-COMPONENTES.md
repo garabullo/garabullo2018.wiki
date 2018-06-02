@@ -1,4 +1,4 @@
-# LISTADO DE COMPONENTES
+# LISTADO DE COMPONENTES DE PLACA ELECTRÓNICA
 ## PCB... **Claro!!!**
 Pcb... del inglés "**P**rinted **C**ircuit **B**oard.
 No confundir con "_pubol clú_ Barcelona" :man_facepalming: 
@@ -36,3 +36,10 @@ ULN2803AG - 1 unidad
 ![](https://github.com/garabullo/garabullo2018/blob/master/imagenes%20placa/pantalla1.jpg)
 
 1.44' SPI 128*128 v1.1
+
+***
+
+# RESTO DE COMPONENTES MECÁNICOS
+## MOTORES
+ :man: **señor optimista nº 1:**- _**"nada... no te preocupes, tengo varios de escornabot"**_
+Siento contrariarle, caballero. Los motores que utiliza escornabot son los 28byj-48 con reductora de 1/64, fáciles de encontrar. Hay otras versiones de estos motores que cuestan aproximadamente lo mismo pero con diferente reductora. Garabullo utiliza motores 28byj-48 con reductora 1/16. Con ello vamos a ganar en velocidad aunque perderemos algo de precisión en los movimientos. No se puede tener todo  :open_hands:
