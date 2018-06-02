@@ -47,4 +47,4 @@ ULN2803AG - 1 unidad
 Siento contrariarle, caballero. Los motores que utiliza escornabot son los 28byj-48 con reductora de 1/64, fáciles de encontrar. Hay otras versiones de estos motores que cuestan aproximadamente lo mismo pero con diferente reductora. Garabullo utiliza motores 28byj-48 con reductora 1/16. Con ello vamos a ganar en velocidad aunque perderemos algo de precisión en los movimientos. No se puede tener todo  :open_hands:
 
 ## Tornillería
-tornillos din7981 de 2.9 x 13mm
+19 tornillos din7981 de 2.9 x 13mm... compra veinte, hombre, compra veinte  :unamused:
