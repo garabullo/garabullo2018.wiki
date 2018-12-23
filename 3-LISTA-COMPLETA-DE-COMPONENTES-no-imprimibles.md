@@ -48,3 +48,6 @@ Siento contrariarle, caballero. Los motores que utiliza escornabot son los 28byj
 
 ## Tornillería
 19 tornillos din7981 de 2.9 x 13mm... compra veinte, hombre, compra veinte  :unamused:
+
+## Bola loca.
+Dos bolas de 10mm de diámetro.
